@@ -1,6 +1,7 @@
-// Build: npx tailwindcss@3 -c tools/tailwind/tailwind.config.js -i tools/tailwind/input.css -o assets/tailwind.css --minify   (run from repo root)
+/** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./index.html'],
+  // data/i18n holds translated strings that carry a few utility classes (e.g. whitespace-nowrap)
+  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './data/**/*.{ts,json}'],
   darkMode: 'class',
   theme: {
     extend: {

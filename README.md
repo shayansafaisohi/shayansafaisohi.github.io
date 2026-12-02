@@ -1,32 +1,40 @@
 # shayansafaisohi.github.io
 
-Personal portfolio — AI automation & full-stack development. Served by GitHub Pages from `main`.
+Personal portfolio — AI automation & full-stack development, built with Next.js as a static export for GitHub Pages.
 
 ## Structure
 
+Next.js (App Router, TypeScript) with `output: 'export'`: `npm run build` writes a fully static site to `out/`, with the Persian (default) text already in `out/index.html`.
+
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole site: markup, styles, translations (9 languages) and scripts |
-| `assets/tailwind.css` | Prebuilt Tailwind utilities used by `index.html` |
-| `assets/showcase.mp4`, `assets/showcase-poster.jpg` | Project showcase video and its poster frame |
-| `assets/resume-<lang>.pdf` | One-page resume in each of the 9 site languages, linked from the nav for the current language |
-| `assets/og-image.jpg` | Link-preview image (Open Graph / Twitter card) |
-| `sitemap.xml`, `robots.txt` | For search engines |
-| `tools/tailwind/` | Tailwind config and input for building `assets/tailwind.css` |
+| `app/layout.tsx` | `<html lang="fa" dir="rtl">`, metadata (title, description, Open Graph, Twitter), JSON-LD, fonts |
+| `app/page.tsx` | The page, assembled from the sections in `components/` |
+| `app/globals.css` | Custom (non-Tailwind) styles, then the Tailwind layers |
+| `components/` | Header, Hero, Projects, Skills, Process, Showcase, Footer, Chat, Background, Effects (pointer / scroll / particle effects) |
+| `components/LanguageProvider.tsx`, `components/T.tsx` | Language state (saved in `localStorage`), `lang` / `dir` switching, translated strings |
+| `data/i18n/<lang>.json` | All page strings in the 9 languages; `data/landmarks.json` holds each language's flag, country name and background photo |
+| `data/projects.ts`, `data/site.ts` | Project cards (icons, chips, demo links), contact links, chat endpoint, marquee list |
+| `public/assets/showcase.mp4`, `public/assets/showcase-poster.jpg` | Project showcase video and its poster frame |
+| `public/assets/resume-<lang>.pdf` | One-page resume in each of the 9 site languages, linked from the nav for the current language |
+| `public/assets/og-image.jpg` | Link-preview image (Open Graph / Twitter card) |
+| `public/sitemap.xml`, `public/robots.txt` | For search engines; `public/.nojekyll` keeps GitHub Pages from hiding `_next/` |
 | `tools/showcase/` | Source scene and renderer for the showcase video |
 | `tools/cv/` | HTML sources and build script for the resumes and the preview image |
 | `tools/chat-worker/` | Cloudflare Worker behind the AI chat assistant |
 
-## Rebuilding Tailwind
-
-Tailwind is **not** loaded from a CDN — the utilities are prebuilt into `assets/tailwind.css`.
-After adding or changing Tailwind classes in `index.html`, rebuild it from the repo root, otherwise the new classes get no styles:
+## Build and local preview
 
 ```bash
-npx tailwindcss@3 -c tools/tailwind/tailwind.config.js -i tools/tailwind/input.css -o assets/tailwind.css --minify
+npm install
+npm run build
+python3 -m http.server 5517 -d out
 ```
 
-Custom (non-Tailwind) styles live in the `<style>` block of `index.html` and need no build step.
+Then open http://localhost:5517. `npm run dev` runs the development server instead.
+The chat assistant only answers on the real domain (the Worker accepts requests from the site's origin only).
+
+Tailwind (v3, `tailwind.config.js`) is part of the build; no separate step.
 
 ## Re-rendering the showcase video
 
@@ -36,7 +44,7 @@ Needs Node.js, Google Chrome, `puppeteer-core` and an ffmpeg binary:
 ```bash
 cd tools/showcase
 npm install puppeteer-core@23
-FFMPEG=/path/to/ffmpeg node render.js video ../../assets/showcase.mp4 30
+FFMPEG=/path/to/ffmpeg node render.js video ../../public/assets/showcase.mp4 30
 ```
 
 `node render.js preview 2.5 9.4` writes PNG previews of single moments instead.
@@ -50,7 +58,7 @@ npm install puppeteer-core@23
 node tools/cv/build.js
 ```
 
-It writes the nine PDFs and `assets/og-image.jpg`, and warns if a resume no longer fits on one page.
+It writes the nine PDFs and `public/assets/og-image.jpg`, and warns if a resume no longer fits on one page.
 
 ## AI chat assistant
 
@@ -65,12 +73,4 @@ npx wrangler login    # first time only
 npx wrangler deploy
 ```
 
-The Worker URL is set in `CHAT_ENDPOINT` inside `index.html`.
-
-## Local preview
-
-```bash
-python -m http.server 5517
-```
-
-Then open http://localhost:5517.
+The Worker URL is set in `CHAT_ENDPOINT` in `data/site.ts`.

@@ -1,10 +1,10 @@
-// Builds assets/resume-<lang>.pdf (one per site language) and assets/og-image.jpg from the HTML templates here.
+// Builds public/assets/resume-<lang>.pdf (one per site language) and public/assets/og-image.jpg from the HTML templates here.
 // Needs puppeteer-core and Google Chrome:  npm install puppeteer-core@23  then  node tools/cv/build.js  (from repo root)
 const puppeteer = require('puppeteer-core');
 const path = require('path');
 
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
-const out = f => path.resolve(__dirname, '../../assets', f);
+const out = f => path.resolve(__dirname, '../../public/assets', f);
 const src = f => 'file:///' + path.resolve(__dirname, f).replace(/\\/g, '/');
 
 (async () => {

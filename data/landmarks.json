@@ -1,0 +1,74 @@
+{
+  "en": {
+    "flagUrl": "https://flagcdn.com/w160/us.png",
+    "dropdownFlag": "https://flagcdn.com/w40/us.png",
+    "countryName": "United States (English)",
+    "landmarkName": "Statue of Liberty",
+    "cityName": "New York City, USA",
+    "bgPhoto": "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1920&q=85"
+  },
+  "fa": {
+    "flagUrl": "https://flagcdn.com/w160/ir.png",
+    "dropdownFlag": "https://flagcdn.com/w40/ir.png",
+    "countryName": "ایران (Persian)",
+    "landmarkName": "تخت جمشید (Persepolis)",
+    "cityName": "شیراز، فارس، ایران",
+    "bgPhoto": "https://images.unsplash.com/photo-1686028731741-d5771a9f665e?auto=format&fit=crop&w=1920&q=85"
+  },
+  "de": {
+    "flagUrl": "https://flagcdn.com/w160/de.png",
+    "dropdownFlag": "https://flagcdn.com/w40/de.png",
+    "countryName": "Deutschland (German)",
+    "landmarkName": "Brandenburger Tor",
+    "cityName": "Berlin, Deutschland",
+    "bgPhoto": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1920&q=85"
+  },
+  "fr": {
+    "flagUrl": "https://flagcdn.com/w160/fr.png",
+    "dropdownFlag": "https://flagcdn.com/w40/fr.png",
+    "countryName": "France (Français)",
+    "landmarkName": "Tour Eiffel",
+    "cityName": "Paris, France",
+    "bgPhoto": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1920&q=85"
+  },
+  "ar": {
+    "flagUrl": "https://flagcdn.com/w160/sa.png",
+    "dropdownFlag": "https://flagcdn.com/w40/sa.png",
+    "countryName": "الوطن العربي (العربية)",
+    "landmarkName": "أهرامات الجيزة (Pyramids)",
+    "cityName": "الجيزة، مصر",
+    "bgPhoto": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=1920&q=85"
+  },
+  "es": {
+    "flagUrl": "https://flagcdn.com/w160/es.png",
+    "dropdownFlag": "https://flagcdn.com/w40/es.png",
+    "countryName": "España (Español)",
+    "landmarkName": "La Sagrada Família",
+    "cityName": "Barcelona, España",
+    "bgPhoto": "https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=1920&q=85"
+  },
+  "it": {
+    "flagUrl": "https://flagcdn.com/w160/it.png",
+    "dropdownFlag": "https://flagcdn.com/w40/it.png",
+    "countryName": "Italia (Italiano)",
+    "landmarkName": "Colosseo (Colosseum)",
+    "cityName": "Roma, Italia",
+    "bgPhoto": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1920&q=85"
+  },
+  "ru": {
+    "flagUrl": "https://flagcdn.com/w160/ru.png",
+    "dropdownFlag": "https://flagcdn.com/w40/ru.png",
+    "countryName": "Россия (Русский)",
+    "landmarkName": "Храм Василия Блаженного",
+    "cityName": "Москва, Россия",
+    "bgPhoto": "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=1920&q=85"
+  },
+  "zh": {
+    "flagUrl": "https://flagcdn.com/w160/cn.png",
+    "dropdownFlag": "https://flagcdn.com/w40/cn.png",
+    "countryName": "中国 (简体中文)",
+    "landmarkName": "万里长城 (Great Wall)",
+    "cityName": "北京，中国",
+    "bgPhoto": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1920&q=85"
+  }
+}
