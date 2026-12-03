@@ -31,6 +31,8 @@ export function Hero() {
       </h1>
 
       <T as="p" k="heroBio" data-reveal style={d(450)} className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto" />
+      {/* Learning path and interests */}
+      <T as="p" k="heroLearn" data-reveal style={d(480)} className="text-slate-400 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto" />
 
       <div data-reveal style={d(500)} className="flex flex-wrap justify-center gap-2 font-mono text-[12px] max-w-3xl">
         {focusTags.map((tag) => (
