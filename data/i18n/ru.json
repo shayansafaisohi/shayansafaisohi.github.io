@@ -83,5 +83,6 @@
   "chatBusy": "Слишком много сообщений — подождите минуту.",
   "chatOffline": "Ассистент пока не подключён.",
   "toastMsg": "Скопировано",
-  "footerText": "© 2026 Shayan Safai Sohi"
+  "footerText": "© 2026 Shayan Safai Sohi",
+  "siteSource": "Исходный код этого сайта"
 }

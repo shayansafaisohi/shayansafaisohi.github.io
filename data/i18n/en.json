@@ -83,5 +83,6 @@
   "chatBusy": "Too many messages — please wait a minute.",
   "chatOffline": "The assistant is not connected yet.",
   "toastMsg": "Copied to clipboard",
-  "footerText": "© 2026 Shayan Safai Sohi"
+  "footerText": "© 2026 Shayan Safai Sohi",
+  "siteSource": "Source code of this site"
 }

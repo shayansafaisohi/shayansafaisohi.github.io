@@ -7,3 +7,8 @@ export const TELEGRAM_BOT = 'https://t.me/shayan_assistantBot';
 export const CHAT_ENDPOINT = 'https://portfolio-chat.shayan-safai-sohi.workers.dev';
 
 export const marqueeItems = ['TypeScript', 'React 19', 'Next.js 16', 'Fastify 5', 'LiveKit', 'WebRTC', 'ONNX Runtime', 'Python', 'Django', 'PostgreSQL', 'Supabase', 'Docker', 'Caddy', 'Playwright', 'Vitest', 'Tailwind v4', 'pnpm', 'WebSockets', 'n8n', 'PWA'];
+
+export const GITHUB = 'https://github.com/shayansafaisohi';
+export const SITE_REPO = `${GITHUB}/shayansafaisohi.github.io`;
+// Empty until the profile URL is confirmed; the footer shows the LinkedIn link only when it is set
+export const LINKEDIN: string = '';
