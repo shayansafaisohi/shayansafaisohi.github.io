@@ -10,5 +10,5 @@ export const marqueeItems = ['TypeScript', 'React 19', 'Next.js 16', 'Fastify 5'
 
 export const GITHUB = 'https://github.com/shayansafaisohi';
 export const SITE_REPO = `${GITHUB}/shayansafaisohi.github.io`;
-// Empty until the profile URL is confirmed; the footer shows the LinkedIn link only when it is set
-export const LINKEDIN: string = '';
+// The footer shows the LinkedIn link only when this is set
+export const LINKEDIN: string = 'https://www.linkedin.com/in/shayan-safai-sohi-1b6924220/';

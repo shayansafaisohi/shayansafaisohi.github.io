@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { DEFAULT_LANG, translations } from '@/data/i18n';
-import { SITE_URL } from '@/data/site';
+import { GITHUB, LINKEDIN, SITE_URL } from '@/data/site';
 import './globals.css';
 
 const title = 'Shayan Safai Sohi — AI Specialist · AI Enablement & Solutions';
@@ -34,7 +34,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, them
 
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'Person', name: 'Shayan Safai Sohi', alternateName: 'شایان صفایی سهی', jobTitle: 'AI Specialist',
-  url: `${SITE_URL}/`, email: 'mailto:shayan.safai.sohi@gmail.com', image: `${SITE_URL}/assets/og-image.jpg`, sameAs: ['https://t.me/shayansafai'],
+  url: `${SITE_URL}/`, email: 'mailto:shayan.safai.sohi@gmail.com', image: `${SITE_URL}/assets/og-image.jpg`, sameAs: ['https://t.me/shayansafai', GITHUB, LINKEDIN],
   knowsAbout: ['AI automation', 'n8n', 'Python', 'LLM agents', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Django', 'PostgreSQL', 'Supabase', 'WebRTC'],
 };
 
